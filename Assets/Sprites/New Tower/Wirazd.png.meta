@@ -1,0 +1,402 @@
+fileFormatVersion: 2
+guid: 39883987210822f49ab7c961ffcc8693
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1347526791721365020
+    second: Wirazd_0
+  - first:
+      213: -1506540421508762063
+    second: Wirazd_1
+  - first:
+      213: -2180442089661497139
+    second: Wirazd_2
+  - first:
+      213: 6898632562510169532
+    second: Wirazd_3
+  - first:
+      213: -7081841230903835405
+    second: Wirazd_4
+  - first:
+      213: -7596479637299421994
+    second: Wirazd_5
+  - first:
+      213: -5442324367691005566
+    second: Wirazd_6
+  - first:
+      213: -3042704416396838426
+    second: Wirazd_7
+  - first:
+      213: -1102010318475998621
+    second: Wirazd_8
+  - first:
+      213: -2386960795307526801
+    second: Wirazd_9
+  - first:
+      213: 5371577188716505805
+    second: Wirazd_10
+  - first:
+      213: 3253966655048487416
+    second: Wirazd_11
+  - first:
+      213: 93640137056621578
+    second: Wirazd_12
+  - first:
+      213: 6731453133441938887
+    second: Wirazd_13
+  - first:
+      213: 6111196594268373694
+    second: Wirazd_14
+  - first:
+      213: 2514414865056088425
+    second: Wirazd_15
+  - first:
+      213: -4896144791812109200
+    second: Wirazd_16
+  - first:
+      213: 3546232966461163414
+    second: Wirazd_17
+  - first:
+      213: -3567801835694543842
+    second: Wirazd_18
+  - first:
+      213: 8185198874503091698
+    second: Wirazd_19
+  - first:
+      213: -1742521595643028944
+    second: Wirazd_20
+  - first:
+      213: 3482568578363728479
+    second: Wirazd_21
+  - first:
+      213: -2555056944141012041
+    second: Wirazd_22
+  - first:
+      213: -106970605644069200
+    second: Wirazd_23
+  - first:
+      213: -8321841257502039045
+    second: Wirazd_24
+  - first:
+      213: 6836912907976131594
+    second: Wirazd_25
+  - first:
+      213: 613271786893351919
+    second: Wirazd_26
+  - first:
+      213: 7348738219360232422
+    second: Wirazd_27
+  - first:
+      213: -7550397505512626365
+    second: Wirazd_28
+  - first:
+      213: 5148601657688932590
+    second: Wirazd_29
+  - first:
+      213: -7811555423484396707
+    second: Wirazd_30
+  - first:
+      213: -7554671111812174263
+    second: Wirazd_31
+  - first:
+      213: -3725501596570855260
+    second: Wirazd_32
+  - first:
+      213: 3352324758581571087
+    second: Wirazd_33
+  - first:
+      213: 6214443099471941075
+    second: Wirazd_34
+  - first:
+      213: -8723070927868922183
+    second: Wirazd_35
+  - first:
+      213: -101115194948049076
+    second: Wirazd_36
+  - first:
+      213: 8080608304091248400
+    second: Wirazd_37
+  - first:
+      213: 3454179349130049196
+    second: Wirazd_38
+  - first:
+      213: 1727316221347916028
+    second: Wirazd_39
+  - first:
+      213: 4917789137965576261
+    second: Wirazd_40
+  - first:
+      213: -9008779163833113862
+    second: Wirazd_41
+  - first:
+      213: -5774413463358475356
+    second: Wirazd_42
+  - first:
+      213: 2893924816545624081
+    second: Wirazd_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 350
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Wirazd_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 362
+        height: 721
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e1502eb58f9c4de0800000000000000
+      internalID: -1347526791721365020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wirazd_1
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 0
+        width: 362
+        height: 721
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 136f338f771b71be0800000000000000
+      internalID: -1506540421508762063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wirazd_2
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 0
+        width: 362
+        height: 721
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc08a60d8738db1e0800000000000000
+      internalID: -2180442089661497139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wirazd_3
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 0
+        width: 362
+        height: 721
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb58c5cd3cddcbf50800000000000000
+      internalID: 6898632562510169532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wirazd_4
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 0
+        width: 362
+        height: 721
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f40344fbee38bd90800000000000000
+      internalID: -7081841230903835405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wirazd_5
+      rect:
+        serializedVersion: 2
+        x: 1810
+        y: 0
+        width: 362
+        height: 721
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dc974b8402e39690800000000000000
+      internalID: -7596479637299421994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d535d534af1927548b8754a4d2281b3c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":362.0,"y":721.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Wirazd_0: -1347526791721365020
+      Wirazd_1: -1506540421508762063
+      Wirazd_2: -2180442089661497139
+      Wirazd_3: 6898632562510169532
+      Wirazd_4: -7081841230903835405
+      Wirazd_5: -7596479637299421994
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

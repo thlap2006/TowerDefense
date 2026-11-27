@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6ac93e03ac036bf47b0d49a1c78b983e, type: 3}
+  m_Name: EconomyConfig
+  m_EditorClassIdentifier: Assembly-CSharp::EconomyConfig
+  defaultStartingGold: 200
+  defaultEnemyGoldReward: 10
+  goldRewardMultiplier: 1
+  scaleRewardByEnemyMaxHealth: 1
+  baseHealthReference: 100
+  archerTowerCost: 100
+  wizardTowerCost: 125
+  lightningTowerCost: 150
+  canonTowerCost: 175
+  defaultTowerCost: 100
